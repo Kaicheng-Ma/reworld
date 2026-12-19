@@ -1,0 +1,13 @@
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="ReWorld.Game.GameState" preserve="all" />
+    <type fullname="ReWorld.Game.Balance" preserve="all" />
+    <type fullname="ReWorld.Game.CaptureReward" preserve="all" />
+    <type fullname="ReWorld.Game.SessionRewards" preserve="all" />
+    <type fullname="ReWorld.Game.DebugWalk" preserve="all" />
+    <type fullname="ReWorld.Game.DailyProgress" preserve="all" />
+    <type fullname="ReWorld.Game.Progress" preserve="all" />
+    <type fullname="ReWorld.Game.WorldState" preserve="all" />
+    <type fullname="ReWorld.Game.Placement" preserve="all" />
+  </assembly>
+</linker>

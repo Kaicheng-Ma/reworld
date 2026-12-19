@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Re:World RealityEvent v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "eventId",
+    "sequence",
+    "eventType",
+    "mode",
+    "sessionId",
+    "occurredAtUtc",
+    "gameDate",
+    "payload"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "eventId": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9223372036854775807
+    },
+    "eventType": {
+      "enum": [
+        "SESSION_STARTED",
+        "SESSION_PAUSED",
+        "SESSION_RESUMED",
+        "ACTIVITY_CHECKPOINT",
+        "REGION_DISCOVERED",
+        "DISCOVERY_CONFIRMED",
+        "SESSION_ENDED"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "NORMAL",
+        "DEBUG"
+      ]
+    },
+    "sessionId": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "occurredAtUtc": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,9})?Z$"
+    },
+    "gameDate": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "eventType": {
+            "const": "SESSION_STARTED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "verificationStatus"
+            ],
+            "properties": {
+              "verificationStatus": {
+                "enum": [
+                  "MODEL_SUPPORTED",
+                  "USER_CONFIRMED"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "eventType": {
+            "const": "ACTIVITY_CHECKPOINT"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "activeSeconds"
+            ],
+            "properties": {
+              "activeSeconds": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2147483647
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "eventType": {
+            "const": "REGION_DISCOVERED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "regionId"
+            ],
+            "properties": {
+              "regionId": {
+                "type": "string",
+                "pattern": "^grid-v1:-?[0-9]{1,9}:-?[0-9]{1,9}$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "eventType": {
+            "const": "DISCOVERY_CONFIRMED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "captureId",
+              "primaryEssence",
+              "classificationScore",
+              "duplicateStatus",
+              "photoRef",
+              "contextTags"
+            ],
+            "properties": {
+              "captureId": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "primaryEssence": {
+                "enum": [
+                  "FLORA",
+                  "AQUA",
+                  "TERRA",
+                  "SKY",
+                  "LIFE",
+                  "CULTURE"
+                ]
+              },
+              "classificationScore": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "duplicateStatus": {
+                "enum": [
+                  "UNIQUE",
+                  "SUSPECTED",
+                  "EXACT"
+                ]
+              },
+              "regionId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^grid-v1:-?[0-9]{1,9}:-?[0-9]{1,9}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "photoRef": {
+                "type": "string",
+                "pattern": "^private/discoveries/[a-zA-Z0-9_-]+\\.[a-zA-Z0-9]+$"
+              },
+              "contextTags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

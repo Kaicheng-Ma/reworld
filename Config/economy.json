@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "essence": [
+    "FLORA",
+    "AQUA",
+    "TERRA",
+    "SKY",
+    "LIFE",
+    "CULTURE"
+  ],
+  "initial": {
+    "vitality": 10,
+    "land": 0,
+    "essencePerType": 0
+  },
+  "effectiveDaySeconds": 300,
+  "dailyTasks": [
+    {
+      "id": "active_5",
+      "metric": "ACTIVE_SECONDS",
+      "threshold": 300,
+      "vitality": 10
+    },
+    {
+      "id": "active_15",
+      "metric": "ACTIVE_SECONDS",
+      "threshold": 900,
+      "vitality": 10
+    },
+    {
+      "id": "active_30",
+      "metric": "ACTIVE_SECONDS",
+      "threshold": 1800,
+      "vitality": 10
+    },
+    {
+      "id": "discover_1",
+      "metric": "UNIQUE_DISCOVERIES",
+      "threshold": 1,
+      "vitality": 5
+    },
+    {
+      "id": "discover_3",
+      "metric": "UNIQUE_DISCOVERIES",
+      "threshold": 3,
+      "vitality": 5
+    },
+    {
+      "id": "new_region",
+      "metric": "NEW_REGIONS",
+      "threshold": 1,
+      "vitality": 10
+    }
+  ],
+  "captureTiers": [
+    {
+      "through": 8,
+      "uniqueEssence": 3,
+      "suspectedEssence": 1,
+      "land": 1
+    },
+    {
+      "through": 16,
+      "uniqueEssence": 2,
+      "suspectedEssence": 1,
+      "land": 1
+    }
+  ],
+  "initialIslandSize": 4,
+  "maxIslandSize": 10,
+  "expandLandCost": 4,
+  "terrainLandCost": {
+    "GRASS": 0,
+    "SOIL": 1,
+    "SAND": 1,
+    "ROCK": 2,
+    "WATER": 3
+  }
+}

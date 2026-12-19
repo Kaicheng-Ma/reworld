@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "gridVersion": 1,
+  "targetMeters": 100,
+  "sampleSeconds": 5,
+  "maxAccuracyMeters": 30,
+  "newRegionConsecutiveFixes": 2,
+  "minRegionDwellSeconds": 4,
+  "maxFixAgeSeconds": 15,
+  "checkpointSeconds": 30,
+  "maxTrustedGapSeconds": 120,
+  "boundaryMeters": 5
+}

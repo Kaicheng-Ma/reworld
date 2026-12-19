@@ -1,0 +1,8 @@
+[
+  "org.jetbrains.kotlin:kotlin-stdlib:2.1.21",
+  "androidx.activity:activity:1.9.3",
+  "androidx.camera:camera-camera2:1.4.2",
+  "androidx.camera:camera-lifecycle:1.4.2",
+  "androidx.camera:camera-view:1.4.2",
+  "com.google.mlkit:image-labeling:17.0.9"
+]

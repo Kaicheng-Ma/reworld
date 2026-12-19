@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "inputLongEdgePixels": 1024,
+  "centerFraction": 0.6,
+  "centerWeight": 0.7,
+  "wholeWeight": 0.3,
+  "minEssenceScore": 0.6,
+  "debugMinEssenceScore": 0.20,
+  "ambiguityGap": 0.15,
+  "rawLabelThreshold": 0.35,
+  "debugRawLabelThreshold": 0.10,
+  "timeoutSeconds": 20,
+  "maxLocationAccuracyMeters": 30,
+  "verificationGrantSeconds": 300,
+  "nearDuplicate": {
+    "maxSeconds": 300,
+    "maxMeters": 30,
+    "maxHammingDistance": 5
+  },
+  "elementLabels": {
+    "FLORA": [
+      27,
+      28,
+      193,
+      266,
+      362
+    ],
+    "AQUA": [
+      241,
+      284,
+      417
+    ],
+    "TERRA": [
+      39,
+      56,
+      337,
+      427
+    ],
+    "SKY": [
+      49,
+      54,
+      445
+    ],
+    "LIFE": [
+      20,
+      223,
+      338,
+      372
+    ],
+    "CULTURE": [
+      9,
+      18,
+      31,
+      366,
+      441,
+      81
+    ]
+  },
+  "outdoor": {
+    "support": [
+      22,
+      39,
+      54,
+      193,
+      241,
+      337,
+      357,
+      417,
+      427
+    ],
+    "indoor": [
+      89,
+      115,
+      154,
+      157,
+      289
+    ],
+    "strongOutdoor": 0.65,
+    "maxIndoorForAccept": 0.45,
+    "strongIndoor": 0.7,
+    "maxOutdoorForReject": 0.45
+  },
+  "contextLabels": {
+    "FESTIVE_DECORATION": [
+      81,
+      109
+    ]
+  },
+  "contextMinScore": 0.7
+}

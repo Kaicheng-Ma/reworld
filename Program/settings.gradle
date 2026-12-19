@@ -1,0 +1,17 @@
+// WP01 hosts the main library and a standalone contract-check app. WP00 remains independently buildable.
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = 'ReWorld'
+include ':reality-engine', ':test-app'

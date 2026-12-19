@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "maxPinned": 3,
+  "blueprints": [
+    {
+      "blueprintId": "broadleaf_tree",
+      "condition": {
+        "discoveries": {
+          "FLORA": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "pine_tree",
+      "condition": {
+        "discoveries": {
+          "FLORA": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "flower_bed",
+      "condition": {
+        "discoveries": {
+          "FLORA": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "little_pond",
+      "condition": {
+        "discoveries": {
+          "AQUA": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "rock_cluster",
+      "condition": {
+        "discoveries": {
+          "TERRA": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "wooden_cabin",
+      "condition": {
+        "discoveries": {
+          "CULTURE": 3
+        }
+      }
+    },
+    {
+      "blueprintId": "birdhouse",
+      "condition": {
+        "discoveries": {
+          "LIFE": 1,
+          "CULTURE": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "starlight_lantern",
+      "condition": {
+        "discoveries": {
+          "SKY": 2
+        }
+      }
+    },
+    {
+      "blueprintId": "garden_bench",
+      "condition": {
+        "discoveries": {
+          "CULTURE": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "emerald_falls",
+      "condition": {
+        "discoveries": {
+          "AQUA": 1,
+          "TERRA": 1
+        },
+        "regions": 2
+      }
+    },
+    {
+      "blueprintId": "butterfly_sanctuary",
+      "condition": {
+        "discoveries": {
+          "FLORA": 1,
+          "AQUA": 1,
+          "LIFE": 1
+        },
+        "totalDiscoveries": 5
+      }
+    },
+    {
+      "blueprintId": "world_tree",
+      "condition": {
+        "discoveries": {
+          "FLORA": 1,
+          "AQUA": 1,
+          "TERRA": 1,
+          "SKY": 1,
+          "LIFE": 1,
+          "CULTURE": 1
+        },
+        "activeDays": 5,
+        "habitatsActivated": 2
+      }
+    },
+    {
+      "blueprintId": "snowpine",
+      "condition": {
+        "window": "winter",
+        "discoveries": {
+          "FLORA": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "winter_lantern",
+      "condition": {
+        "window": "winter",
+        "anyDiscoveries": {
+          "SKY": 1,
+          "CULTURE": 1
+        }
+      }
+    },
+    {
+      "blueprintId": "crystal_lake",
+      "condition": {
+        "window": "winter",
+        "discoveries": {
+          "AQUA": 1,
+          "TERRA": 1,
+          "FLORA": 1
+        },
+        "regions": 2
+      }
+    },
+    {
+      "blueprintId": "festive_tree",
+      "condition": {
+        "window": "christmas",
+        "discoveries": {
+          "FLORA": 1
+        },
+        "contextDiscoveries": [
+          {
+            "essence": "CULTURE",
+            "tag": "FESTIVE_DECORATION",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "blueprintId": "winter_wonderland",
+      "condition": {
+        "window": "winter",
+        "requiresBlueprints": [
+          "snowpine",
+          "winter_lantern",
+          "crystal_lake"
+        ],
+        "activeDays": 3,
+        "requiresHabitats": [
+          "winter_habitat"
+        ]
+      }
+    }
+  ]
+}

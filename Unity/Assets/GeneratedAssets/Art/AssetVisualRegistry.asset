@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f6db4d2234373841b521b7f2d2ae1de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReWorld.Art.AssetVisualRegistry
+  assets:
+  - assetId: broadleaf_tree
+    prefab: {fileID: 319644298370215319, guid: f5f4459b87f6ccf4aae4d91e108c9477, type: 3}
+    thumbnail: {fileID: 21300000, guid: 3cb777a7677e38e47902204b4e46b4ad, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: pine_tree
+    prefab: {fileID: 4972990941907963025, guid: 9eb1e6ed0c9581348bee37fb15c637be, type: 3}
+    thumbnail: {fileID: 21300000, guid: 52991d0cabe8e374b8af97dae1a1ab81, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: flower_bed
+    prefab: {fileID: 7985354150125310900, guid: e2fdf7cc5cb16e548a688ec7cc23b318, type: 3}
+    thumbnail: {fileID: 21300000, guid: 305f699482055714e8e3fdaa95221602, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: little_pond
+    prefab: {fileID: 5677716512114341655, guid: 0025806dc65e4e644917a0c69ad73810, type: 3}
+    thumbnail: {fileID: 21300000, guid: a5c080ccd284e5e4e801a9162f26171c, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: RIPPLE
+  - assetId: rock_cluster
+    prefab: {fileID: 7874457145386796749, guid: 99ad215b152dbbe4a8db0d7de7d750e6, type: 3}
+    thumbnail: {fileID: 21300000, guid: a1c43406e36aef74f8353162e8468f4e, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: wooden_cabin
+    prefab: {fileID: 1165786949594088648, guid: 93582f9e12e045c40810f80c5e04e79a, type: 3}
+    thumbnail: {fileID: 21300000, guid: a4dd6cfd13fb6d945b6eb5d5491733a6, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: birdhouse
+    prefab: {fileID: 4061944850432377740, guid: 2277ff58dedc31c44979b75504ffa18f, type: 3}
+    thumbnail: {fileID: 21300000, guid: 86b04843e2f430643b1ff175daafe288, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: starlight_lantern
+    prefab: {fileID: 3759756812007711575, guid: 5926b103237b52045ab9fca12afcb5b2, type: 3}
+    thumbnail: {fileID: 21300000, guid: 65757beaaa87c97488ee00a7dbd0dfb8, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: garden_bench
+    prefab: {fileID: 77536664629683614, guid: bb6d1c940602df24aaf39218190cbc1d, type: 3}
+    thumbnail: {fileID: 21300000, guid: 6045d171b634ac74bbe0ccf502d95b7e, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: emerald_falls
+    prefab: {fileID: 7194836559217349500, guid: f73949f05cb1a9044854a74f2663466c, type: 3}
+    thumbnail: {fileID: 21300000, guid: 28bd3fc77b39bd74f81901226b5e6304, type: 3}
+    footprint: {x: 2, y: 2}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: butterfly_sanctuary
+    prefab: {fileID: 6371285770339736895, guid: 02a365ece55de49448a4b5c822811343, type: 3}
+    thumbnail: {fileID: 21300000, guid: cbb97663a94c5b84d80f29998a37f217, type: 3}
+    footprint: {x: 2, y: 2}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: world_tree
+    prefab: {fileID: 366951519799098894, guid: 4708b0f4f2810944284c41452b78253a, type: 3}
+    thumbnail: {fileID: 21300000, guid: 5e5a5e8c79d27a2468969cc742330fc2, type: 3}
+    footprint: {x: 2, y: 2}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: snowpine
+    prefab: {fileID: 4902827802559501172, guid: 7065d5a5820f53544a89e47d45bde5d8, type: 3}
+    thumbnail: {fileID: 21300000, guid: fe2ee612b15b4f34aa57e8f100a90312, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: winter_lantern
+    prefab: {fileID: 8299984865952174874, guid: c16370ba2b644d945b2c43dcb7e09e8d, type: 3}
+    thumbnail: {fileID: 21300000, guid: 532a3312b83976945a22ba056c45ac52, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: crystal_lake
+    prefab: {fileID: 237273718247128283, guid: 589279ed2f85b3d40bf36f307d8465c0, type: 3}
+    thumbnail: {fileID: 21300000, guid: 9bee315be44f07845848bfde7ca51274, type: 3}
+    footprint: {x: 2, y: 2}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: RIPPLE
+  - assetId: festive_tree
+    prefab: {fileID: 7965192910369588531, guid: 0c4f1e110c06af24898a778d617914a6, type: 3}
+    thumbnail: {fileID: 21300000, guid: a10b7cd196b78624c8952395cf76407f, type: 3}
+    footprint: {x: 1, y: 1}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  - assetId: winter_wonderland
+    prefab: {fileID: 8029659215817264382, guid: 843f4663920e5ae488d3a96be710eb88, type: 3}
+    thumbnail: {fileID: 21300000, guid: d89b2c4b8e6c45c40bb7c7203a62475a, type: 3}
+    footprint: {x: 2, y: 2}
+    pivot: ANCHOR_TILE_CENTER_GROUND
+    effectId: 
+  effects:
+  - effectId: BUTTERFLY
+    prefab: {fileID: 3332218123704059730, guid: be626e865b73813478e4e1221724da60, type: 3}
+    activityBounds:
+      m_Center: {x: 0, y: 0.46, z: 0}
+      m_Extent: {x: 0.74, y: 0.635, z: 0.74}
+    instanceLimit: 3
+  - effectId: BIRD
+    prefab: {fileID: 248754201398926245, guid: 9c910d15048055545b6524359aca8291, type: 3}
+    activityBounds:
+      m_Center: {x: 0, y: 0.8, z: 0}
+      m_Extent: {x: 0.74, y: 0.635, z: 0.74}
+    instanceLimit: 2
+  - effectId: RIPPLE
+    prefab: {fileID: 8052189832098319029, guid: 84e9e2fe28675b14180f6912fa813ff0, type: 3}
+    activityBounds:
+      m_Center: {x: 0, y: 0.46, z: 0}
+      m_Extent: {x: 0.74, y: 0.635, z: 0.74}
+    instanceLimit: 3
+  - effectId: RESTING
+    prefab: {fileID: 6280907284389110769, guid: a48121c884938644fa3ea33d07856347, type: 3}
+    activityBounds:
+      m_Center: {x: 0, y: 0.46, z: 0}
+      m_Extent: {x: 0.74, y: 0.635, z: 0.74}
+    instanceLimit: 3
+  - effectId: SNOW
+    prefab: {fileID: 4127711830430974893, guid: 205e35e9249bd3e4d85807f8c92bb102, type: 3}
+    activityBounds:
+      m_Center: {x: 0, y: 0.46, z: 0}
+      m_Extent: {x: 0.74, y: 0.635, z: 0.74}
+    instanceLimit: 2
+  - effectId: FISH
+    prefab: {fileID: 4752422549057723219, guid: d7381579f9f59bb4194ae3338307816d, type: 3}
+    activityBounds:
+      m_Center: {x: 0, y: 0.46, z: 0}
+      m_Extent: {x: 0.74, y: 0.635, z: 0.74}
+    instanceLimit: 3
+  terrain:
+  - id: GRASS
+    prefab: {fileID: 4717523557075446854, guid: 4a484df5a94ef8e4fa1e906b43bce188, type: 3}
+  - id: SOIL
+    prefab: {fileID: 4536775774772109375, guid: 9e2e3c1778eb9c3498ba703f4563bd89, type: 3}
+  - id: SAND
+    prefab: {fileID: 687558894164880129, guid: de59925adb4169c4e911125e15192856, type: 3}
+  - id: ROCK
+    prefab: {fileID: 7695570972940738022, guid: 2ed671153bffe9e43ad2fe4ca0d82e90, type: 3}
+  - id: WATER
+    prefab: {fileID: 8003958769851349011, guid: 9928107f3a9336640b84c1d2d1f70a38, type: 3}
+  - id: FROST
+    prefab: {fileID: 663005944884689154, guid: d6ef4876e70203c40a7d743d579ad401, type: 3}
+  icons:
+  - id: FLORA
+    sprite: {fileID: 21300000, guid: ba405af41aae5904caa49a752112d248, type: 3}
+  - id: AQUA
+    sprite: {fileID: 21300000, guid: 9b75760be1ab5a84289a4345ecb1837a, type: 3}
+  - id: TERRA
+    sprite: {fileID: 21300000, guid: 45f08fbeb614586459703d9933126aaf, type: 3}
+  - id: SKY
+    sprite: {fileID: 21300000, guid: d44a196b1310aa64da142eebb4565248, type: 3}
+  - id: LIFE
+    sprite: {fileID: 21300000, guid: 4e9a38993c96af54fa8e72f00ac98b95, type: 3}
+  - id: CULTURE
+    sprite: {fileID: 21300000, guid: a438a1f77db9c95499112b6d4cfa9a63, type: 3}
+  - id: VITALITY
+    sprite: {fileID: 21300000, guid: c5cde8dbd2e3f9f43b7251d24d655922, type: 3}
+  - id: LAND
+    sprite: {fileID: 21300000, guid: a3b583728c13d794b9431adf87dff199, type: 3}
+  - id: BLUEPRINT
+    sprite: {fileID: 21300000, guid: 3a9248eb0d0e09c4f8204d204a2fbdf5, type: 3}

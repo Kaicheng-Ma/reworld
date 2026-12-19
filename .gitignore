@@ -1,0 +1,40 @@
+# Build products and device captures
+/BuildOutput/
+/Documentation/Evidence/
+*.apk
+*.aab
+*.log
+*.zip
+
+# Unity and Android workspace state
+/Unity/Library/
+/Unity/Logs/
+/Unity/Temp/
+/Unity/Obj/
+/Unity/UserSettings/
+**/.gradle/
+**/.kotlin/
+**/build/
+**/.idea/
+**/__pycache__/
+*.wlt
+
+# Local configuration, credentials, and player data
+local.properties
+key.properties
+credentials.json
+google-services.json
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+/project_change_log.md

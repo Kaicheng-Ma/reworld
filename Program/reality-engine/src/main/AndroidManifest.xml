@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <!-- Private provider attaches app context for both the native and Unity hosts. -->
+    <application>
+        <service android:name="edu.dku.reworld.reality.exploration.ExplorationService"
+            android:exported="false" android:foregroundServiceType="location" />
+        <activity android:name="edu.dku.reworld.reality.exploration.LocationPermissionActivity"
+            android:exported="false" android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <activity android:name="edu.dku.reworld.reality.vision.VisionCameraActivity" android:exported="false" android:screenOrientation="portrait" android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <provider android:name="edu.dku.reworld.reality.RuntimeContextProvider"
+            android:authorities="${applicationId}.reworld.native-runtime"
+            android:exported="false" />
+    </application>
+</manifest>

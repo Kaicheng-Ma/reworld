@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "tileSizeMeters": 1,
+  "pivot": "ANCHOR_TILE_CENTER_GROUND",
+  "assets": [
+    {
+      "assetId": "broadleaf_tree",
+      "name": "Broadleaf Tree",
+      "rarity": "COMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "broadleaf_tree",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "tree",
+        "plant"
+      ],
+      "cost": {
+        "vitality": 8,
+        "essence": {
+          "FLORA": 2
+        }
+      }
+    },
+    {
+      "assetId": "pine_tree",
+      "name": "Pine Tree",
+      "rarity": "COMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "pine_tree",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "tree",
+        "plant"
+      ],
+      "cost": {
+        "vitality": 10,
+        "essence": {
+          "FLORA": 3
+        }
+      }
+    },
+    {
+      "assetId": "flower_bed",
+      "name": "Flower Bed",
+      "rarity": "COMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "flower_bed",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "flower_bed",
+        "plant"
+      ],
+      "cost": {
+        "vitality": 5,
+        "essence": {
+          "FLORA": 2
+        }
+      }
+    },
+    {
+      "assetId": "little_pond",
+      "name": "Little Pond",
+      "rarity": "COMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "little_pond",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "pond"
+      ],
+      "cost": {
+        "vitality": 15,
+        "essence": {
+          "AQUA": 3
+        }
+      }
+    },
+    {
+      "assetId": "rock_cluster",
+      "name": "Rock Cluster",
+      "rarity": "COMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "rock_cluster",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "rock"
+      ],
+      "cost": {
+        "vitality": 5,
+        "essence": {
+          "TERRA": 2
+        }
+      }
+    },
+    {
+      "assetId": "wooden_cabin",
+      "name": "Wooden Cabin",
+      "rarity": "UNCOMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "wooden_cabin",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "building"
+      ],
+      "cost": {
+        "vitality": 25,
+        "essence": {
+          "CULTURE": 5
+        }
+      }
+    },
+    {
+      "assetId": "birdhouse",
+      "name": "Birdhouse",
+      "rarity": "UNCOMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "birdhouse",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "birdhouse"
+      ],
+      "cost": {
+        "vitality": 15,
+        "essence": {
+          "CULTURE": 3,
+          "LIFE": 2
+        }
+      }
+    },
+    {
+      "assetId": "starlight_lantern",
+      "name": "Starlight Lantern",
+      "rarity": "UNCOMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "starlight_lantern",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "lantern"
+      ],
+      "cost": {
+        "vitality": 15,
+        "essence": {
+          "SKY": 3
+        }
+      }
+    },
+    {
+      "assetId": "garden_bench",
+      "name": "Garden Bench",
+      "rarity": "COMMON",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "garden_bench",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "bench"
+      ],
+      "cost": {
+        "vitality": 8,
+        "essence": {
+          "CULTURE": 2
+        }
+      }
+    },
+    {
+      "assetId": "emerald_falls",
+      "name": "Emerald Falls",
+      "rarity": "RARE",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "emerald_falls",
+      "footprint": {
+        "width": 2,
+        "depth": 2
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "water_feature"
+      ],
+      "cost": {
+        "vitality": 60,
+        "essence": {
+          "AQUA": 8,
+          "TERRA": 4
+        }
+      }
+    },
+    {
+      "assetId": "butterfly_sanctuary",
+      "name": "Butterfly Sanctuary",
+      "rarity": "RARE",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "butterfly_sanctuary",
+      "footprint": {
+        "width": 2,
+        "depth": 2
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "garden"
+      ],
+      "cost": {
+        "vitality": 40,
+        "essence": {
+          "FLORA": 5,
+          "AQUA": 3,
+          "LIFE": 2
+        }
+      }
+    },
+    {
+      "assetId": "world_tree",
+      "name": "World Tree",
+      "rarity": "LEGENDARY",
+      "collection": "BASE",
+      "availability": "PERMANENT",
+      "blueprintId": "world_tree",
+      "footprint": {
+        "width": 2,
+        "depth": 2
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "tree",
+        "plant"
+      ],
+      "cost": {
+        "vitality": 120,
+        "essence": {
+          "FLORA": 10,
+          "TERRA": 4,
+          "SKY": 4,
+          "LIFE": 4,
+          "AQUA": 2,
+          "CULTURE": 2
+        }
+      }
+    },
+    {
+      "assetId": "snowpine",
+      "name": "Snowpine",
+      "rarity": "COMMON",
+      "collection": "WINTER",
+      "availability": "SEASONAL",
+      "blueprintId": "snowpine",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "tree",
+        "plant",
+        "snowpine"
+      ],
+      "cost": {
+        "vitality": 10,
+        "essence": {
+          "FLORA": 2
+        }
+      }
+    },
+    {
+      "assetId": "winter_lantern",
+      "name": "Winter Lantern",
+      "rarity": "COMMON",
+      "collection": "WINTER",
+      "availability": "SEASONAL",
+      "blueprintId": "winter_lantern",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "lantern",
+        "winter_lantern"
+      ],
+      "cost": {
+        "vitality": 10,
+        "essence": {
+          "SKY": 2
+        }
+      }
+    },
+    {
+      "assetId": "crystal_lake",
+      "name": "Crystal Lake",
+      "rarity": "RARE",
+      "collection": "WINTER",
+      "availability": "SEASONAL",
+      "blueprintId": "crystal_lake",
+      "footprint": {
+        "width": 2,
+        "depth": 2
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "pond"
+      ],
+      "cost": {
+        "vitality": 40,
+        "essence": {
+          "AQUA": 5,
+          "TERRA": 3
+        }
+      }
+    },
+    {
+      "assetId": "festive_tree",
+      "name": "Festive Tree",
+      "rarity": "RARE",
+      "collection": "WINTER",
+      "availability": "FESTIVAL",
+      "blueprintId": "festive_tree",
+      "footprint": {
+        "width": 1,
+        "depth": 1
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "tree",
+        "plant"
+      ],
+      "cost": {
+        "vitality": 30,
+        "essence": {
+          "FLORA": 4,
+          "CULTURE": 3
+        }
+      }
+    },
+    {
+      "assetId": "winter_wonderland",
+      "name": "Winter Wonderland",
+      "rarity": "LEGENDARY",
+      "collection": "WINTER",
+      "availability": "SEASONAL",
+      "blueprintId": "winter_wonderland",
+      "footprint": {
+        "width": 2,
+        "depth": 2
+      },
+      "compatibleTerrain": [
+        "GRASS",
+        "SOIL"
+      ],
+      "tags": [
+        "landmark"
+      ],
+      "cost": {
+        "vitality": 100,
+        "essence": {
+          "FLORA": 9,
+          "AQUA": 6,
+          "SKY": 5,
+          "CULTURE": 4
+        }
+      }
+    }
+  ]
+}

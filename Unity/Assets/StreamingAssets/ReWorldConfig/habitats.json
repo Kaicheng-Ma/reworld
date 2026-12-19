@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "maxAnimals": 12,
+  "maxParticles": 100,
+  "rules": [
+    {
+      "id": "butterfly_habitat",
+      "anchorTag": "flower_bed",
+      "requiredTags": {
+        "tree": 1,
+        "flower_bed": 2
+      },
+      "maxInstances": 3,
+      "effectId": "BUTTERFLY",
+      "radiusTiles": 2
+    },
+    {
+      "id": "bird_sanctuary",
+      "anchorTag": "birdhouse",
+      "requiredTags": {
+        "tree": 2,
+        "birdhouse": 1
+      },
+      "maxInstances": 2,
+      "effectId": "BIRD",
+      "radiusTiles": 2
+    },
+    {
+      "id": "waterside_habitat",
+      "anchorTag": "pond",
+      "requiredTags": {
+        "pond": 1,
+        "plant": 2
+      },
+      "maxInstances": 1,
+      "effectId": "RIPPLE",
+      "radiusTiles": 2
+    },
+    {
+      "id": "resting_garden",
+      "anchorTag": "bench",
+      "requiredTags": {
+        "bench": 1,
+        "tree": 1,
+        "flower_bed": 1
+      },
+      "maxInstances": 1,
+      "effectId": "RESTING",
+      "radiusTiles": 2
+    },
+    {
+      "id": "winter_habitat",
+      "anchorTag": "winter_lantern",
+      "requiredTags": {
+        "snowpine": 3,
+        "winter_lantern": 1
+      },
+      "maxInstances": 1,
+      "effectId": "SNOW",
+      "radiusTiles": 2
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+[
+  {
+    "name": "normal-start",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000001",
+      "sequence": 1,
+      "eventType": "SESSION_STARTED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "verificationStatus": "MODEL_SUPPORTED"
+      }
+    },
+    "want": "10000000-0000-4000-8000-000000000001|NORMAL|SESSION_STARTED|10000000-0000-4000-8000-000000000101|2026-12-12T15:59:50Z|2026-12-12|1"
+  },
+  {
+    "name": "cumulative-checkpoint",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000002",
+      "sequence": 2,
+      "eventType": "ACTIVITY_CHECKPOINT",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "activeSeconds": 300
+      }
+    },
+    "want": "10000000-0000-4000-8000-000000000002|NORMAL|ACTIVITY_CHECKPOINT|10000000-0000-4000-8000-000000000101|2026-12-12T15:59:50Z|2026-12-12|2"
+  },
+  {
+    "name": "duplicate-replay",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000002",
+      "sequence": 2,
+      "eventType": "ACTIVITY_CHECKPOINT",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "activeSeconds": 300
+      }
+    },
+    "want": "10000000-0000-4000-8000-000000000002|NORMAL|ACTIVITY_CHECKPOINT|10000000-0000-4000-8000-000000000101|2026-12-12T15:59:50Z|2026-12-12|2"
+  },
+  {
+    "name": "negative-region",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000003",
+      "sequence": 3,
+      "eventType": "REGION_DISCOVERED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "regionId": "grid-v1:123:-456"
+      }
+    },
+    "want": "10000000-0000-4000-8000-000000000003|NORMAL|REGION_DISCOVERED|10000000-0000-4000-8000-000000000101|2026-12-12T15:59:50Z|2026-12-12|3"
+  },
+  {
+    "name": "next-local-day",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000004",
+      "sequence": 4,
+      "eventType": "DISCOVERY_CONFIRMED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T16:00:20Z",
+      "gameDate": "2026-12-13",
+      "payload": {
+        "captureId": "10000000-0000-4000-8000-000000000021",
+        "primaryEssence": "FLORA",
+        "classificationScore": 0.82,
+        "duplicateStatus": "UNIQUE",
+        "regionId": "grid-v1:123:-456",
+        "contextTags": [
+          "WINTER"
+        ],
+        "photoRef": "private/discoveries/fixture.jpg"
+      }
+    },
+    "want": "10000000-0000-4000-8000-000000000004|NORMAL|DISCOVERY_CONFIRMED|10000000-0000-4000-8000-000000000101|2026-12-12T16:00:20Z|2026-12-13|4"
+  },
+  {
+    "name": "debug-isolation",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000005",
+      "sequence": 5,
+      "eventType": "ACTIVITY_CHECKPOINT",
+      "mode": "DEBUG",
+      "sessionId": "10000000-0000-4000-8000-000000000102",
+      "occurredAtUtc": "2026-12-12T16:02:30Z",
+      "gameDate": "2026-12-13",
+      "payload": {
+        "activeSeconds": 900
+      }
+    },
+    "want": "10000000-0000-4000-8000-000000000005|DEBUG|ACTIVITY_CHECKPOINT|10000000-0000-4000-8000-000000000102|2026-12-12T16:02:30Z|2026-12-13|5"
+  },
+  {
+    "name": "unknown-field",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000001",
+      "sequence": 1,
+      "eventType": "SESSION_STARTED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "verificationStatus": "MODEL_SUPPORTED"
+      },
+      "trace": "future"
+    },
+    "want": "10000000-0000-4000-8000-000000000001|NORMAL|SESSION_STARTED|10000000-0000-4000-8000-000000000101|2026-12-12T15:59:50Z|2026-12-12|1"
+  },
+  {
+    "name": "unknown-schema",
+    "input": {
+      "schemaVersion": 2,
+      "eventId": "10000000-0000-4000-8000-000000000001",
+      "sequence": 1,
+      "eventType": "SESSION_STARTED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "verificationStatus": "MODEL_SUPPORTED"
+      }
+    },
+    "error": "UNSUPPORTED_VERSION"
+  },
+  {
+    "name": "unknown-event",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000001",
+      "sequence": 1,
+      "eventType": "UNKNOWN",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "verificationStatus": "MODEL_SUPPORTED"
+      }
+    },
+    "error": "INVALID_FIELD"
+  },
+  {
+    "name": "numeric-enum",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000001",
+      "sequence": 1,
+      "eventType": "SESSION_STARTED",
+      "mode": 0,
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "verificationStatus": "MODEL_SUPPORTED"
+      }
+    },
+    "error": "INVALID_FIELD"
+  },
+  {
+    "name": "invalid-date",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000001",
+      "sequence": 1,
+      "eventType": "SESSION_STARTED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-02-30",
+      "payload": {
+        "verificationStatus": "MODEL_SUPPORTED"
+      }
+    },
+    "error": "INVALID_FIELD"
+  },
+  {
+    "name": "non-utc-time",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000001",
+      "sequence": 1,
+      "eventType": "SESSION_STARTED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T23:59:50+08:00",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "verificationStatus": "MODEL_SUPPORTED"
+      }
+    },
+    "error": "INVALID_FIELD"
+  },
+  {
+    "name": "negative-checkpoint",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000002",
+      "sequence": 2,
+      "eventType": "ACTIVITY_CHECKPOINT",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "activeSeconds": -1
+      }
+    },
+    "error": "INVALID_FIELD"
+  },
+  {
+    "name": "null-session",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000001",
+      "sequence": 1,
+      "eventType": "SESSION_STARTED",
+      "mode": "NORMAL",
+      "sessionId": null,
+      "occurredAtUtc": "2026-12-12T15:59:50Z",
+      "gameDate": "2026-12-12",
+      "payload": {
+        "verificationStatus": "MODEL_SUPPORTED"
+      }
+    },
+    "error": "INVALID_FIELD"
+  },
+  {
+    "name": "unknown-essence",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000004",
+      "sequence": 4,
+      "eventType": "DISCOVERY_CONFIRMED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T16:00:20Z",
+      "gameDate": "2026-12-13",
+      "payload": {
+        "captureId": "10000000-0000-4000-8000-000000000021",
+        "primaryEssence": "FIRE",
+        "classificationScore": 0.82,
+        "duplicateStatus": "UNIQUE",
+        "regionId": "grid-v1:123:-456",
+        "contextTags": [
+          "WINTER"
+        ],
+        "photoRef": "private/discoveries/fixture.jpg"
+      }
+    },
+    "error": "INVALID_FIELD"
+  },
+  {
+    "name": "unsafe-photo-ref",
+    "input": {
+      "schemaVersion": 1,
+      "eventId": "10000000-0000-4000-8000-000000000004",
+      "sequence": 4,
+      "eventType": "DISCOVERY_CONFIRMED",
+      "mode": "NORMAL",
+      "sessionId": "10000000-0000-4000-8000-000000000101",
+      "occurredAtUtc": "2026-12-12T16:00:20Z",
+      "gameDate": "2026-12-13",
+      "payload": {
+        "captureId": "10000000-0000-4000-8000-000000000021",
+        "primaryEssence": "FLORA",
+        "classificationScore": 0.82,
+        "duplicateStatus": "UNIQUE",
+        "regionId": "grid-v1:123:-456",
+        "contextTags": [
+          "WINTER"
+        ],
+        "photoRef": "private/discoveries/../../fixture.jpg"
+      }
+    },
+    "error": "INVALID_FIELD"
+  }
+]

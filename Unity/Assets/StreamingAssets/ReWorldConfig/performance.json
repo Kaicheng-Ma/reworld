@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "targetFps": 30,
+  "renderScaleMin": 0.75,
+  "renderScaleMax": 1,
+  "msaa": 0,
+  "graphicsApi": "OPEN_GLES_3",
+  "postProcessing": false
+}
