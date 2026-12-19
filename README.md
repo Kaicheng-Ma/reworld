@@ -1,6 +1,6 @@
 # Re:World
 
-Re:World is a playable Android prototype by Kaicheng Ma. It turns outdoor activity, GPS exploration, and photo discoveries into resources and blueprints for building a personal low-poly island.
+Re:World is a playable Android prototype by Kaicheng Ma. Outdoor activity, GPS exploration, and photo discoveries contribute to milestones. Meeting blueprint requirements opens up building options, and earned resources let players shape a personal low-poly island.
 
 [Read the case study and watch the demo](https://kaicheng-ma.github.io/projects/reworld.html)
 
@@ -8,11 +8,11 @@ Re:World is a playable Android prototype by Kaicheng Ma. It turns outdoor activi
 
 - Start a verified outdoor session and uncover cells on a real-world exploration map.
 - Photograph something you notice. On-device image labeling proposes eligible categories, and you choose one primary Essence to record.
-- Use earned resources to unlock blueprints, place objects, reshape the island, and activate local habitats by arranging objects together.
+- Unlock blueprints by meeting their requirements. Use Vitality and Essence to place newly purchased objects and spend Land to expand the island or change terrain. Arrange objects together to activate local habitats.
 
 ## How it works
 
-Kotlin handles CameraX, on-device ML Kit image labeling, GPS sessions, and durable SQLite events. Separate workers handle vision, activity, and storage. Unity and C# handle the interface, rewards, and island. The JNI bridge delivers pending events, and Unity acknowledges them after saving the new game state. Persisted event IDs protect rewards from duplicate delivery.
+Kotlin handles CameraX, on-device ML Kit image labeling, GPS sessions, and durable SQLite events. The vision worker labels images and computes fingerprints. The activity worker handles session timing and GPS, and the storage worker checks for duplicate discoveries and records ordered events. Unity and C# handle the interface, rewards, and island. The JNI bridge delivers pending events, and Unity acknowledges them after successfully saving the new game state on its background save worker. Persisted event IDs protect rewards from duplicate delivery.
 
 The explored grid and saved island are stored locally. Online AMap imagery is optional and requires a separately configured AMap Web Service credential. The app can show the recorded grid without the online basemap.
 
@@ -45,6 +45,6 @@ adb install -r .\BuildOutput\ReWorld-WP09.apk
 | `Config/` and `Contracts/` | Shared configuration, event schema, and contract test fixtures |
 | `BuildTools/` | Build, configuration synchronization, packaging, and candidate validation |
 
-This repository is based on the 0.2.6 source snapshot. The Android prototype was exercised on an Android 10 handset. The case study distinguishes the documented field run from staged rendering and isolated builder demonstrations.
+This repository is based on the v0.2.6 source snapshot. An Android 10 field run used v0.2.3 and verified one outdoor-to-build sequence through a restart. A separate v0.2.6 test verified retaining the local grid offline and restoring the online basemap after reconnecting. These checks cover one handset. The case study also includes separate debug builder footage and staged Unity renders.
 
 [Technical references](REFERENCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
